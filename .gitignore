@@ -1,0 +1,80 @@
+# =============================================================================
+# WarShip Rating - GitHub icin temiz repo kurallari
+# Kaynak kod, dokuman, kucuk ornekler ve yardimci scriptler kalsin.
+# Buyuk veri setleri, model agirliklari, egitim/validasyon ciktilari ve lokal
+# calisma dosyalari repoya girmesin.
+# =============================================================================
+
+# --- Python cache / paket artifaktlari ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Sanal ortamlar ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE, lokal ajan ve kullaniciya ozel dosyalar ---
+.vscode/
+.idea/
+.agents/
+.claude/
+.codex/
+
+# --- Isletim sistemi / gecici dosyalar ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.temp
+*.log
+
+# --- Buyuk veri setleri ---
+# Ham/processed/renders dataset klasorleri cok buyuk oldugu icin repoya alinmaz.
+# Kucuk demo gorselleri gerekiyorsa sadece datasets/test_images/ altina koy.
+datasets/*
+!datasets/test_images/
+!datasets/test_images/**
+!datasets/README.md
+
+# --- Cikti klasorleri ---
+outputs/
+runs/
+wandb/
+mlruns/
+
+# --- Eski/debug/arsiv dosyalari ---
+archive/
+unity/scene_backups/
+
+# --- Model agirliklari ve egitim ciktilari ---
+# .pt dosyalari genelde 20-80 MB+; gerekirse GitHub Releases/Drive/Git LFS ile paylas.
+models/**/*.pt
+models/**/weights/
+models/training/runs/
+models/**/events.out.tfevents*
+models/**/train_batch*.jpg
+models/**/val_batch*.jpg
+
+# --- Rapor dosyalari ve rapor gorselleri ---
+# Hocaya GitHub linki kod odakli gitsin; rapor ve rapordaki asset'ler repoya alinmaz.
+WarShip_Rating_Proje_Raporu.docx
+docs/*
+!docs/README.md
+
+# --- Node artifaktlari (rapor/script tarafinda olusabilir) ---
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

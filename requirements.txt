@@ -1,0 +1,9 @@
+# Calisma zamani bagimliliklari
+ultralytics>=8.3.0      # YOLO egitim/cikarim
+sahi>=0.11.0            # dilimleme destekli kucuk nesne tespiti (iki asamali cikarim)
+opencv-python>=4.8.0   # goruntu okuma/yazma, ROI, gorsellestirme
+numpy>=1.24.0          # sayisal islemler
+Pillow>=10.0.0         # GUI gorselleri ve dataset kirpma
+matplotlib>=3.7.0      # rapor diyagramlari / egitim grafikleri
+
+# tkinter Python standart kutuphanesindedir (ayrica kurulum gerektirmez).
